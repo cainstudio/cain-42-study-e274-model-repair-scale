@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e274-model-repair-scale-2026-11-25",
+  "seal": "OMEGA-000000233",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T14:15:32Z",
+  "sealed_merkle_root": "b813f6e47a7de46af082507b9d76ab28bc4502bfd37c8adbe501ef7d7f0729c5",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]

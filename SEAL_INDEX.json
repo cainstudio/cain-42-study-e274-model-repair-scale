@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e274-model-repair-scale-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e274-model-repair-scale-2026-11-25/",
+   "decision_id": "fd_09d55781279c416fa16b219d",
+   "ip_flagged": 0,
+   "merkle_root": "b813f6e47a7de46af082507b9d76ab28bc4502bfd37c8adbe501ef7d7f0729c5",
+   "seal_label": "OMEGA-000000233",
+   "seal_number": 233,
+   "sealed_at": "2026-11-25T14:15:32Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e274_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e274.verify.v1\", \"checks\": 31, \"passed\": 31, \"failed\": [], \"counts\": {\"opus\": 90, \"opus_extra\": 60, \"original\": 30, \"sealed\": 540}, \"spend_us"
+  }
+ }
+}
